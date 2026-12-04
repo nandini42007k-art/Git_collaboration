@@ -1,7 +1,3 @@
-Git COllaboration Experiment
-Developer: Student A
-cat > student.txt << 'EOF'
-Git COllaboration Experiment
-Developer: Student A
-
-Topic: Remote Repository
+Git Collaboration Experiment
+Developer:Student A
+Topic:Remote Repository
